@@ -29,9 +29,9 @@ I build and fix CI/CD pipelines, Kubernetes platforms and cloud infrastructure, 
 ## Selected publications
 
 - **Agentic AI for DevOps: A Structured Evidence Map of Verification and Operational Authority in CI/CD, Incident Response, and Infrastructure Management**, *Journal of Intelligent Decision Making and Information Science* (2026)
-- **Quantum-Enhanced Transactional Cloud Operations Using Agentic AI**, IEEE SoutheastCon (2026)
-- **The Future of Trustworthy AI: Trends and Predictions**, chapter in *Trustworthy AI Systems*, Springer Nature (2026)
-- **DevOps-Enabled Cloud-Native Architectures for Scalable and Resilient IoT Applications: A Kubernetes-Based Approach**, IEEE I-SMAC (2025)
+- **Quantum-Enhanced Transactional Cloud Operations Using Agentic AI**, IEEE SoutheastCon (2026) · [DOI](https://doi.org/10.1109/SoutheastCon63549.2026.11476139)
+- **The Future of Trustworthy AI: Trends and Predictions**, chapter in *Trustworthy AI Systems*, Springer Nature (2026) · [DOI](https://doi.org/10.1007/978-3-032-15606-8_15)
+- **DevOps-Enabled Cloud-Native Architectures for Scalable and Resilient IoT Applications: A Kubernetes-Based Approach**, IEEE I-SMAC (2025) · [DOI](https://doi.org/10.1109/I-SMAC65734.2025.11597587)
 - **Priority-Aware Heuristic Load Balancing Framework for IoT Applications in Fog–Cloud Environments**, IEEE IIPEM (2025) · [DOI](https://doi.org/10.1109/IIPEM65914.2025.11548242)
 - **Multi-Agent Reinforcement Learning with Policy-Driven Shift-Left Integration and Resource Allocation in Cloud**, IEEE ICCETM (2025) · [DOI](https://doi.org/10.1109/ICCETM66557.2025.11558058)
 
