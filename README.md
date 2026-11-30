@@ -22,13 +22,14 @@ I build and fix CI/CD pipelines, Kubernetes platforms and cloud infrastructure, 
 - AWS Certified DevOps Engineer – Professional · Certified Kubernetes Administrator · Certified Kubernetes Application Developer
 - AWS Elastic Beanstalk Subject Matter Expert
 - IEEE Senior Member · IEEE Day 2025 Ambassador
-- 10 scholarly publications with IEEE and Springer Nature
+- 11 scholarly publications with IEEE and Springer Nature
 - 22 peer-review and judging roles, including Springer Nature's *AI and Ethics*, IEEE and ACM SIGKDD workshops, and Manning and BPB books
 - Speaker at DevOpsDays Dallas 2025
 
 ## Selected publications
 
 - **Agentic AI for DevOps: A Structured Evidence Map of Verification and Operational Authority in CI/CD, Incident Response, and Infrastructure Management**, *Journal of Intelligent Decision Making and Information Science* (2026)
+- **Multi-Agent Coordination with Human Oversight: A Formal Analysis of Responsibility Allocation in AI-Assisted Decision Systems**, IEEE ICORIS (2026) · [DOI](https://doi.org/10.1109/ICORIS71889.2026.11768918)
 - **Quantum-Enhanced Transactional Cloud Operations Using Agentic AI**, IEEE SoutheastCon (2026) · [DOI](https://doi.org/10.1109/SoutheastCon63549.2026.11476139)
 - **The Future of Trustworthy AI: Trends and Predictions**, chapter in *Trustworthy AI Systems*, Springer Nature (2026) · [DOI](https://doi.org/10.1007/978-3-032-15606-8_15)
 - **DevOps-Enabled Cloud-Native Architectures for Scalable and Resilient IoT Applications: A Kubernetes-Based Approach**, IEEE I-SMAC (2025) · [DOI](https://doi.org/10.1109/I-SMAC65734.2025.11597587)
