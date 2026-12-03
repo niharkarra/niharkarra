@@ -38,6 +38,17 @@ I build and fix CI/CD pipelines, Kubernetes platforms and cloud infrastructure, 
 
 [Full list on Google Scholar →](https://scholar.google.com/citations?user=xuB6H7AAAAAJ&hl=en)
 
+## Websites
+
+| Site | What it is |
+|---|---|
+| [EB-1A evidence portfolio](https://niharkarra.github.io/eb1a-tracker/) | Judging, publications, awards and contributions, organized by EB-1A criteria |
+| [Resume](https://niharkarra.github.io/eb1a-tracker/resume.html) | Printable resume |
+| [Resume API](https://karnihar.awsps.myinstance.com/) | Flask resume API running on AWS Elastic Beanstalk |
+| [Task tracker](https://niharkarra.github.io/task-tracker/) | Tasks, bills and document expiry dates, with sync to a private repo |
+| [Health tracker](https://niharkarra.github.io/health-tracker/) | Daily supplements, weight, food, water, sleep and exercise |
+| [Monthly expenses](https://niharkarra.github.io/monthly-expenses/) | Month-by-month house and personal costs with charts |
+
 ## Featured repositories
 
 | Repository | What it is |
